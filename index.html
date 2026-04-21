@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>霓虹擂台 Neon Clash</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="title-wrap">
+        <p class="badge">BROWSER FIGHTER</p>
+        <h1>霓虹擂台 <span>Neon Clash</span></h1>
+      </header>
+
+      <section class="hud">
+        <article class="health-track player1">
+          <div class="label-row">
+            <strong>劍豪・蒼牙</strong>
+            <span>A/D · W · F</span>
+          </div>
+          <div class="bar"><div id="hp1" class="fill p1"></div></div>
+        </article>
+
+        <div id="status" class="status" aria-live="polite">READY</div>
+
+        <article class="health-track player2">
+          <div class="label-row">
+            <strong>巫刃・紅月</strong>
+            <span>←/→ · ↑ · /</span>
+          </div>
+          <div class="bar"><div id="hp2" class="fill p2"></div></div>
+        </article>
+      </section>
+
+      <div class="arena-frame">
+        <canvas id="arena" width="960" height="520" aria-label="格鬥場"></canvas>
+      </div>
+
+      <footer class="controls">
+        <p>先把對手血量打到 0，贏下這回合！</p>
+        <div class="actions">
+          <button id="restart" type="button">重新開戰</button>
+          <button id="demo" type="button">展示模式：關</button>
+        </div>
+      </footer>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
